@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vườn truyện của em • Tân Sơn Nhì</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203e53;font:17px/1.5 "Segoe UI",Arial,sans-serif;background:linear-gradient(#d8f4ff,#fffced 65%);min-height:100vh}
+body:before,body:after{content:"";position:fixed;bottom:-12vh;height:29vh;width:80%;background:#caeac4;border-radius:50% 50% 0 0;z-index:-1;left:-18%;transform:rotate(5deg)}
+body:after{left:auto;right:-14%;background:#aee0c1;transform:rotate(-7deg)}
+header,main{max-width:1160px;margin:auto;padding:24px;text-align:center}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{font-size:20px;font-weight:800}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;border-radius:28px;background:white;padding:11px 20px;font-weight:700;box-shadow:0 4px #244d651c;transition:transform .18s}
+button:hover{transform:translateY(-4px)}button:active{transform:translateY(2px)}:focus-visible{outline:4px solid #1565ba;outline-offset:3px}
+header button,.back{font-size:15px}h1,h2,p{margin:0}h1{font-size:clamp(30px,4.2vw,53px);line-height:1.22;margin:14px auto;letter-spacing:-1px}h1:focus{outline:none}
+.step{font-size:14px;font-weight:800;letter-spacing:1.6px;color:#20685f;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:36px auto}
+.card{border:5px solid white;border-radius:28px;padding:0 0 18px;overflow:hidden;font-size:20px;box-shadow:0 6px 0 #30506515,0 10px 22px #30506510;display:flex;align-items:center;flex-direction:column}
+.card svg{width:100%;background:var(--bg);margin-bottom:16px;border-radius:0 0 45% 45% / 0 0 12% 12%}
+.card span{font-size:15px;font-weight:500;margin:6px 10px;color:#526476}
+.primary{background:#22695e;color:white;box-shadow:0 5px #12493e;padding:14px 26px}.actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:22px 0}
+.ideas{max-width:800px;margin:24px auto}.idea{display:flex;align-items:center;width:100%;text-align:left;margin:16px auto;gap:18px;border-radius:22px;padding:20px}.idea strong{font-size:21px;display:block}.idea small{font-size:16px;font-weight:400}.icon{background:var(--bg);padding:10px;font-size:32px;border-radius:18px}.arrow{margin-left:auto;font-size:25px}
+article,dialog{background:white;border:0;border-radius:26px;max-width:780px;margin:18px auto;padding:28px;text-align:left;box-shadow:0 8px 30px #173e4a14;color:inherit}dialog{margin:auto;width:min(92%,600px)}dialog::backdrop{background:#14354577}dialog p{margin:14px 0}
+label{display:block;font-weight:700;margin-top:16px}input,textarea{display:block;width:100%;padding:10px 14px;border:2px solid #cedfdd;border-radius:14px;margin-top:6px;background:#fbfefd;font-weight:400}textarea{resize:vertical;min-height:80px}.hint{background:#fff5d6;padding:14px;border-radius:16px;margin:12px 0}.paper{white-space:pre-wrap;overflow-wrap:anywhere;display:none}
+@media(max-width:940px){.grid{grid-template-columns:repeat(6,1fr);max-width:690px}.card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}}
+@media(max-width:620px){header,main{padding:15px}header{font-size:16px}header button,.back{font-size:14px;padding:10px}.grid{grid-template-columns:1fr 1fr;gap:12px;margin:20px auto}.card,.card:nth-child(4){grid-column:auto;font-size:17px;padding-bottom:8px}.card:last-child{grid-column:1/3;width:calc(50% - 6px);justify-self:center}.card svg{margin-bottom:8px}.card span{font-size:14px}.idea,article{padding:14px;gap:10px}.icon{font-size:24px;padding:6px}.idea strong{font-size:18px}}
+@media print{header,.actions,.step,.back,input,textarea,dialog{display:none}body{background:white;font-size:14px}body:before,body:after{display:none}article,main{box-shadow:none;padding:0}h1{font-size:24px}.paper{display:block;min-height:36px;border-bottom:1px dotted #888}}
+</style>
+<header><div>📖 Vườn truyện của em</div><button onclick="document.querySelector('dialog').showModal()">Thể lệ hội thi</button></header>
+<main></main>
+<dialog><div class="row"><h2>Hội thi kể chuyện tiếng Anh</h2><button onclick="this.closest('dialog').close()" aria-label="Đóng">✕</button></div>
+<p>Trường Tiểu học Tân Sơn Nhì • 2026–2027<br>Khối 3, 4, 5 • Thi một mình hoặc theo nhóm 2 bạn. Mỗi lớp tối đa 5 sản phẩm.</p>
+<p><b>Vòng 1 · Gửi ngày 26/02/2027</b><br>Em tự sáng tác một truyện ngắn, dùng AI để thiết kế truyện và tự kể bằng tiếng Anh. Clip dài tối đa 5 phút.</p>
+<ol><li>Giới thiệu họ tên, lớp và tên clip.</li><li>Kể chuyện bằng giọng của em. Trường khuyến khích thêm phụ đề tiếng Anh.</li><li>Nêu thông điệp và chào kết thúc.</li></ol>
+<p>Nhờ người lớn giúp đăng clip lên YouTube ở chế độ “Không công khai”. Gửi đường dẫn và tệp âm thanh gốc lời kể qua Google Form của trường. Đặt tên sản phẩm theo mẫu <b>lớp_họ và tên học sinh</b>.</p>
+<p><b>Vòng 2 · 22–26/03/2027</b><br>Nếu được chọn, em thuyết trình trực tiếp về nội dung và ý tưởng trong tối đa 5 phút, rồi trả lời 1–2 câu hỏi.</p>
+<small>Theo kế hoạch 373/KH-TSN, trang 1–3. Các ý tưởng truyện trong trang này là gợi ý để em tự sáng tác.</small></dialog>
+<script>
+const topics=[
+['Tình bạn','Em và những người bạn','#ffdfdf',[
+['☂️','Một chiếc ô, hai người bạn','Trời đổ mưa. Em chỉ có một chiếc ô nhỏ, còn bạn mới thì đang đứng một mình.','It is raining. I have a small umbrella.','rain · mưa | share · chia sẻ | dry · khô ráo','Em làm thế nào để cả hai cùng về nhà?'],
+['🖍️','Màu xanh cuối cùng','Hai bạn cùng cần cây bút xanh cuối cùng để vẽ hai bức tranh khác nhau.','We both need the blue crayon.','blue · xanh dương | draw · vẽ | together · cùng nhau','Hai bức tranh có thể ghép thành hình gì?'],
+['⚽','Cú sút trượt','Bạn sút trượt quả bóng quyết định và không muốn chơi nữa.','My friend misses the goal.','team · đội | sad · buồn | try again · thử lại','Em sẽ nói gì để bạn muốn trở lại sân?']]],
+['Nơi em yêu','Gia đình, quê hương và đất nước','#ffe7be',[
+['🍲','Mùi hương nhà bà','Bà quên mất một nguyên liệu trong món canh cả nhà yêu thích.','Grandma and I are making soup.','kitchen · bếp | smell · mùi hương | family · gia đình','Em tìm ra nguyên liệu ấy nhờ kỷ niệm nào?'],
+['💌','Tấm thiệp quê em','Bạn ở xa muốn biết quê em đẹp ra sao, nhưng tấm thiệp chỉ đủ chỗ cho một bức tranh.','I want to show you my hometown.','street · phố | river · sông | home · nhà','Em chọn vẽ nơi nào và kể kỷ niệm gì ở đó?'],
+['🪁','Cánh diều đi khắp Việt Nam','Một cơn gió đưa diều của em bay qua những vùng đất mới.','My kite flies over Vietnam.','kite · diều | mountain · núi | sea · biển','Diều sẽ mang câu chuyện gì về kể cho cả nhà?']]],
+['Quanh em','Con vật, đồ vật và cây cối','#dbeaff',[
+['🐾','Dấu chân tí hon','Sáng nào cũng có một hàng dấu chân nhỏ bên cửa sổ.','I see tiny footprints by my window.','tiny · bé xíu | follow · đi theo | paw · bàn chân thú','Em lần theo dấu chân và gặp ai?'],
+['🎒','Chiếc cặp biết nói','Một sáng, chiếc cặp thì thầm rằng nó bị đau bụng.','My schoolbag can talk!','heavy · nặng | book · sách | help · giúp đỡ','Em tìm thấy gì bên trong cặp?'],
+['🌱','Hạt mầm ngủ quên','Các chậu khác đã xanh lá, riêng chậu của em vẫn chỉ có đất.','My little seed is still asleep.','seed · hạt | sunlight · ánh nắng | grow · lớn lên','Em thử thay đổi điều gì để giúp hạt nảy mầm?']]],
+['Trái Đất xanh','Bảo vệ môi trường và tiết kiệm','#d3f4dd',[
+['💧','Giọt nước kêu cứu','Sau giờ ra chơi, em nghe tiếng tí tách trong sân trường vắng.','I hear a little drop of water.','tap · vòi nước | turn off · khóa lại | save · tiết kiệm','Em tìm tiếng động ở đâu và làm sao để nước không bị lãng phí?'],
+['🧴','Đời mới của chai nhựa','Một chai nhựa rỗng ao ước trở thành thứ có ích cho lớp em.','I am an empty plastic bottle.','reuse · dùng lại | pot · chậu | plant · cây','Em và người lớn biến chai thành món gì?'],
+['💡','Bóng đèn muốn ngủ','Cả lớp đã ra sân mà đèn vẫn sáng trưng.','The classroom is empty, but the lights are on.','light · đèn | switch off · tắt | remember · nhớ','Em nghĩ ra mẹo gì để cả lớp nhớ tắt đèn?']]],
+['Ước mơ của em','Nghề em muốn làm khi lớn lên','#e9dfff',[
+['🩺','Bác sĩ của Miu','Em mơ mình là bác sĩ thú y. Bệnh nhân đầu tiên trốn dưới ghế.','I am a vet. My first patient is a kitten.','vet · bác sĩ thú y | scared · sợ | gentle · dịu dàng','Em làm gì để Miu tin tưởng em?'],
+['🚀','Bưu thiếp từ Mặt Trăng','Trong chuyến bay đầu tiên, em nhìn thấy Trái Đất bé như một viên bi.','I am an astronaut on the Moon.','astronaut · phi hành gia | Earth · Trái Đất | miss · nhớ','Em muốn gửi lời gì về nhà sau khi nhìn thấy cảnh ấy?'],
+['🏗️','Cây cầu trong mơ','Em muốn làm kỹ sư để giúp các bạn bên kia suối đến trường dễ hơn.','I want to build a bridge.','engineer · kỹ sư | bridge · cầu | safe · an toàn','Em thử làm mô hình cầu bằng gì khi lần đầu cầu bị đổ?']]]]
+const face=(x,y)=>`<g transform="translate(${x} ${y})" fill="#303855"><circle cx="-12" r="3"/><circle cx="12" r="3"/><path d="M-5 4q5 8 10 0" fill="none" stroke="#303855" stroke-width="2.6"/><path d="M-21 7h5m32 0h5" stroke="#fa918c" stroke-width="6"/></g>`
+const bear=(x,y,c)=>`<g transform="translate(${x} ${y})" fill="${c}"><circle cx="-26" cy="-24" r="14"/><circle cx="26" cy="-24" r="14"/><ellipse rx="40" ry="35"/>${face(0,0)}</g>`
+const art=[
+bear(66,91,'#da8b52')+bear(134,91,'#fff9ef')+'<path fill="#eb5063" d="M100 58C42 21 94 9 100 30C109 8 156 24 100 58"/>',
+'<circle cx="143" cy="42" r="22" fill="#ffbf39"/><rect x="54" y="62" width="92" height="68" rx="9" fill="#fffaf1"/><path d="M39 68L100 20L161 68Q165 76 153 76H47Q35 76 39 68" fill="#f26d51"/><path d="M85 130V117a15 15 0 0 1 30 0V130" fill="#efac68"/>'+face(100,86),
+'<path fill="#f9a94d" d="M49 83L52 29Q54 20 63 27L89 47H111L137 27Q146 20 148 29L151 83"/><ellipse cx="100" cy="86" rx="54" ry="43" fill="#ffb859"/><path d="M87 48l2 12m11-14v17m13-15-2 12" stroke="#db813c" stroke-width="6"/><ellipse cx="100" cy="100" rx="32" ry="22" fill="#fff4da"/>'+face(100,91)+'<path d="M58 91l-23-4m23 13-22 5m106-14 23-4m-23 13 22 5" stroke="#83533e" stroke-width="3"/>',
+'<circle cx="100" cy="79" r="54" fill="#4caff0"/><path fill="#79db82" d="M50 59Q72 16 116 28Q124 47 94 50Q89 76 70 68Q57 85 50 59M149 57Q168 99 124 127Q100 114 119 101Q112 89 135 79ZM48 92Q82 89 89 132Q59 126 48 92"/>'+face(100,78),
+'<g transform="rotate(32 100 80)"><path fill="#ffb737" d="M84 107Q88 133 100 145Q112 133 116 107"/><path fill="#ec6372" d="M80 70Q51 89 60 121L89 105H111L140 121Q149 89 120 70"/><path fill="#fff" d="M100 9Q59 45 79 110H121Q141 45 100 9"/><path fill="#ec6372" d="M100 9Q87 20 80 39H120Q113 20 100 9"/><circle cx="100" cy="67" r="18" fill="#87dafa" stroke="#5067a4" stroke-width="6"/></g>']
+function illustration(i){return `<svg aria-hidden="true" viewBox="0 0 200 155" stroke-linecap="round"><ellipse cx="100" cy="132" rx="64" ry="7" fill="#45536b18"/><path fill="white" d="M30 26l4 12 11 4-11 4-4 12-4-12-11-4 11-4ZM168 88l4 12 11 4-11 4-4 12-4-12-11-4 11-4Z"/><circle cx="166" cy="36" r="5" fill="white"/>${art[i]}</svg>`}
+const main=document.querySelector('main'),drafts={}
+let current=-1
+function show(step,title,body){
+main.innerHTML=`<div class="step">Bước ${step} / 3 · ${['Chọn chủ đề','Chọn ý tưởng','Truyện của em'][step-1]}</div><h1 tabindex="-1">${title}</h1>${body}`
+main.querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0)}
+function home(){show(1,'Em muốn kể chuyện gì?',`<p>Chạm vào một bức tranh để khám phá 3 ý tưởng nhé!</p><div class="grid">${topics.map(([name,desc,color],i)=>`<button class="card" style="--bg:${color}" onclick="ideas(${i})">${illustration(i)}${name}<span>${desc}</span></button>`).join('')}</div><button class="primary" onclick="surprise()">🎲 Chọn giúp em một ý tưởng</button>${current<0?'':`<div class="actions"><button onclick="writeStory(current)">Viết tiếp truyện vừa chọn →</button></div>`}`)}
+function ideas(i){const [name,desc,color,list]=topics[i]
+show(2,name,`<p>Em thích câu chuyện nào nhất?</p><div class="ideas" style="--bg:${color}">${list.map(([icon,title,start],j)=>`<button class="idea" onclick="writeStory(${3*i+j})"><span class="icon">${icon}</span><span><strong>${title}</strong><small>${start}</small></span><span class="arrow">›</span></button>`).join('')}</div><button class="back" onclick="home()">← Chọn chủ đề khác</button>`)}
+function surprise(){let n=Math.floor(Math.random()*(current<0?15:14));writeStory(current>=0&&n>=current?n+1:n)}
+function writeStory(n){
+current=n
+const i=Math.floor(n/3),[name,desc,color,list]=topics[i],[icon,title,start,en,words,q]=list[n%3]
+const fields=['Tên truyện của em','Ai là nhân vật chính? Chuyện xảy ra ở đâu?',q,'Chuyện kết thúc thế nào? Em muốn nhắn điều gì?']
+const values=drafts[n]??=[title,'','','']
+show(3,icon+' '+title,`<p>${name} · ${desc}</p><article><p><b>Chuyện bắt đầu thế này…</b> ${start}</p><div class="hint">Em có thể mở đầu bằng câu <b lang="en">${en}</b><br><small>${words}</small></div><p>Em có thể đổi cả tên truyện lẫn tình huống. Viết vài ý bằng tiếng Việt hoặc tiếng Anh nhé!</p>
+${fields.map((f,k)=>`<label>${f}${k?'<textarea rows="2"></textarea>':'<input>'}</label><div class="paper"></div>`).join('')}
+</article><div class="actions"><button class="primary" id="save">↓ Tải phiếu ý tưởng</button><button onclick="window.print()">In phiếu</button></div><small>Nhớ tải phiếu trước khi đóng trang để giữ bài của em.</small><div class="actions"><button onclick="ideas(${i})">← Đổi ý tưởng</button><button onclick="home()">Chọn lại chủ đề</button><button onclick="surprise()">🎲 Bốc thăm lần nữa</button></div>`)
+const papers=main.querySelectorAll('.paper')
+main.querySelectorAll('input,textarea').forEach((el,k)=>{el.value=papers[k].textContent=values[k];el.oninput=()=>papers[k].textContent=values[k]=el.value})
+document.getElementById('save').onclick=()=>{
+const content=['VƯỜN TRUYỆN CỦA EM',name+' • '+desc,start,en,words,...fields.map((f,k)=>f+'\n'+(values[k]||'...........................')),'Khi làm clip, em nhớ giới thiệu tên, lớp, tên truyện, tự kể bằng tiếng Anh, nêu thông điệp và chào kết thúc. Tối đa 5 phút.'].join('\r\n\r\n')
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/plain;charset=utf-8'}));a.download='Phieu-y-tuong-'+(n+1)+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+}
+home()
+</script>
+</html>
